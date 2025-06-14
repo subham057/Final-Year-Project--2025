@@ -2,7 +2,7 @@ import { clerkClient } from '@clerk/express';
 
 export const protectEducator = async (req, res, next) => {
   try {
-    const { userId } = await req.auth(); // Fix here
+    const { userId } = await req.auth(); 
 
     const user = await clerkClient.users.getUser(userId);
 
@@ -15,3 +15,5 @@ export const protectEducator = async (req, res, next) => {
     res.status(500).json({ success: false, message: error.message });
   }
 };
+
+

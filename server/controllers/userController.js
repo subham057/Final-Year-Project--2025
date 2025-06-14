@@ -89,7 +89,7 @@ export const purchaseCourse = async (req,res)=>{
 
 //update user coourse progress
 
-export const updateUserCourseProgress = async ()=>{
+export const updateUserCourseProgress = async (req, res)=>{
   try {
     const userId = req.auth.userId
     const { courseId, lectureId} = req.body
@@ -127,7 +127,7 @@ export const getUserCourseProgress = async (req, res)=>{
     const { courseId, lectureId} = req.body
 
     const ProgressData = await CourseProgress.findOne({userId, courseId})
-    res.json({success: true, ProgressData})
+    res.json({ success: true, progressData: ProgressData })
     } catch (error) {
        res.json({ success: false, message: error.message });
     }
