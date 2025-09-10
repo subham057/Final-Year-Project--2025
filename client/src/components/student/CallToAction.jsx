@@ -7,9 +7,9 @@ const CallToAction = () => {
       <h1 className="text-xl md:text-4xl text-gray-800 font-semibold">Learn anything, anytime, anywhere</h1>
       <p className="text-gray-500 sm:text-sm"> 
       
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint quam
-        dolorum adipisci repudiandae, <br/> cumque amet optio blanditiis. Voluptatem,
-        nam alias.
+        Empower your learning journey with expert-led courses, interactive content, and 24/7 access—designed to help you grow at your own pace, from any device, anywhere in the world.
+        
+        
       </p>
       <div className="flex items-center font-medium gap-6 mt-4">
         <button className="px-10 py-3 rounded-md text-white bg-blue-600">Get started</button>

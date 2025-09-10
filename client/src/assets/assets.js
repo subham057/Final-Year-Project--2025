@@ -103,11 +103,11 @@ export const dummyEducatorData = {
 
 export const dummyTestimonial = [
     {
-        name: 'Donald Jackman',
-        role: 'SWE 1 @ Amazon',
+        name: 'Arnab Bhowmik',
+        role: ' B.Tech Student',
         image: assets.profile_img_1,
         rating: 5,
-        feedback: 'I\'ve been using Imagify for nearly two years, primarily for Instagram, and it has been incredibly user-friendly, making my work much easier.',
+        feedback: 'EZ-Learn has completely transformed the way I study. The courses are easy to follow and available anytime I need them!',
     },
     {
         name: 'Richard Nelson',

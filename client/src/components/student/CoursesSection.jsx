@@ -10,9 +10,9 @@ const CoursesSection = () => {
     <div className="pd-16 md:px-40 px-8">
       <h2 className="text-3xl font-medium text-gray-800">Learn from the best</h2>
       <p className="text-sm md:text-base text-gray-500 mt-3">
-        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugiat fuga in
-        distinctio.<br/> Facere consequuntur pariatur quia! in distinctio. Facere
-        consequuntur pariatur quia!
+        
+        Gain knowledge from experienced instructors and industry professionals. Our curated courses are designed to give you real-world skills, guided by experts who are passionate about teaching.
+        
       </p>
       <div className="grid grid-cols-auto px-4 md:px-0 md:my-16 my-10 gap-4">
         {allCourses.slice(0,4).map((course, index)=> <CourseCard key={index} course={course} />)}

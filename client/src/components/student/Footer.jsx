@@ -8,9 +8,7 @@ const Footer = () => {
         <div className="flex flex-col md:items-start items-center w-full">
           <img src={assets.logo_dark} alt="logo" />
           <p className="mt-6 text-center md:text-left text-sm text-white/80">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore
-            obcaecati sequi laboriosam quisquam illo dolorum odio ab ipsam
-            explicabo, veniam laudantium.
+            Empowering learners through accessible, interactive, and high-quality online education. Learn anytime, anywhere.
           </p>
         </div>
         <div className="flex flex-col md:items-start items-center w-full">
@@ -48,7 +46,7 @@ const Footer = () => {
         </div>
       </div>
       <p className="py-4 text-center text-xs md:text-sm text-white/60">
-        Copyright 2025 in lms. All rights reserved
+        © 2025 EZ-Learn
       </p>
     </footer>
   );

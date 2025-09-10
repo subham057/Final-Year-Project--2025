@@ -6,9 +6,9 @@ const TestimonialsSection = () => {
     <div className="pb-14 px-8 md:px-0">
       <h2 className="text-3xl font-medium text-gray-800">Testimonials</h2>
       <p className="md:text-base text-gray-500 mt-3">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam
-        asperiores amet a! Commodi incidunt doloribus impedit <br/> ipsam facere
-        cumque porro! ipsum dolor sit
+        
+        Feedback from these happy customers helps us in reaching the heights
+        
       </p>
       <div className="grid grid-cols-auto gap-8 mt-14">
         {dummyTestimonial.map((testimonial, index)=>(

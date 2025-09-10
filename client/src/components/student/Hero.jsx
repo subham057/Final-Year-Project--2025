@@ -14,13 +14,11 @@ const Hero = () => {
         />
       </h1>
       <p className="md:block hidden text-gray-500 max-w-2xl mx-auto">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque
-        repellendus veritatis deleniti, aut voluptatum voluptatibus similique
-        animi accusamus. 
+        Learn anything, anytime, anywhere
+        Discover high-quality courses designed to boost your skills, fuel your passion, and help you succeed — all at your own pace. 
       </p>
       <p className="md:hidden text-gray-500 max-w-sm mx-auto">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque
-        repellendus veritatis deleniti
+        Empowering learners through accessible, interactive, and high-quality online education. Learn anytime, anywhere.
       </p>
       <SearchBar/>
     </div>
